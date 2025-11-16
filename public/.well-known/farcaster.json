@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "name": "Dollar Onchain",
+  "icon": "https://dollar-navy.vercel.app/icon.png",
+  "description": "Premium on-chain waitlist powered by Base + Farcaster Mini App.",
+  "aboutUrl": "https://dollar-navy.vercel.app",
+
+  "homepage": "https://dollar-navy.vercel.app",
+
+  "app": {
+    "platform": "web",
+    "url": "https://dollar-navy.vercel.app"
+  },
+
+  "navigation": {
+    "tabs": [
+      {
+        "id": "home",
+        "title": "Waitlist",
+        "url": "https://dollar-navy.vercel.app"
+      }
+    ]
+  },
+
+  "baseBuilder": {
+    "ownerAddress": "0xcDE56e7fa8235552960C625E3115De123ED4EB92"
+  }
+}
